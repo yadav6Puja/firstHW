@@ -1,4 +1,4 @@
-public class Books implements Printable {
+public class Books implements Printable  {
     String title;
     String Author;
 

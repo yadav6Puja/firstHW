@@ -59,6 +59,17 @@ public class Main {
 //            num.printDetails();
 //        }
         //
+
+
+        Library[] items = new Library[3];
+        items[0] = new Book("Puja");
+        items[1] = new Book("Raju");
+        items[2] = new Magazine(6743);
+
+        for(Library item : items)
+        {
+            item.getInfo();
+        }
         // books.printDetails();
        // System.out.println(triangle.area());
         //// car.brand = "Toyota";
