@@ -4,7 +4,7 @@ import java.util.stream.Collectors;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InsufficientFundsException {
 
         int [] arr ={7,6,4,8,8,1};
         Car car = new Car(120,"Toyato");
@@ -86,6 +86,16 @@ public class Main {
 //        System.out.println(obj.removeDuplicatesStream(arr));
 //        System.out.println(obj.getOddEven(arr));
 //        System.out.println(obj.avearge(arr));
+
+
+        Wallet wallet = new Wallet();
+        wallet.deposit(500);
+        try {
+            wallet.withdraw(300);
+          //  System.out.println("Remaining balance");
+        } catch (InsufficientFundsException e) {
+            System.out.println("Insufficient Exception"+ e.getMessage());
+        }
 
     }
 
